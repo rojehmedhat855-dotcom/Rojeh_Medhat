@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rojeh Medhat's personal portfolio — front-end developer and web creator."
+    />
+    <title>Rojeh Medhat | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <!-- Intro loading screen -->
+    <div class="intro-loader" aria-label="Loading portfolio">
+      <div class="loader-content">
+        <div class="loader-photo">
+          <img src="profile.webp" alt="Rojeh" />
+        </div>
+        <h2 class="loader-name">Rojeh</h2>
+        <div class="loader-spinner" aria-hidden="true"></div>
+        <p class="loader-caption">Welcome to my portfolio</p>
+      </div>
+    </div>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#home">R<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Let's talk <span>↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy hero-enter-left">
+          <div class="eyebrow">
+            <span class="status-dot"></span> Available for creative projects
+          </div>
+          <p class="intro">Hello, I'm</p>
+          <h1>Rojeh <span>Medhat.</span></h1>
+          <h2>
+            Front-End Developer <span class="divider-mark">|</span> Web Creator
+          </h2>
+          <p class="hero-description">
+            I create modern, responsive websites with clean code and thoughtful
+            details. I enjoy turning ideas into simple, beautiful digital
+            experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"
+              >Explore my work <span>↗</span></a
+            >
+            <a class="button button-secondary" href="#contact">Contact me</a>
+          </div>
+          <div class="hero-meta">
+            <span><i></i> Based in Egypt</span>
+            <span>Learning. Building. Improving.</span>
+          </div>
+        </div>
+
+        <div class="portrait-area hero-enter-right">
+          <div class="portrait-glow"></div>
+          <div class="portrait-frame">
+            <img
+              src="profile.webp"
+              alt="Portrait of Rojeh Medhat"
+              class="portrait"
+            />
+          </div>
+          <div class="floating-tag tag-top">
+            <span class="tag-icon">✦</span> Creative mind
+          </div>
+          <div class="floating-tag tag-bottom">
+            <span class="tag-dot"></span> Front-end in progress
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+      </section>
+
+      <section class="content-section section-wrap" id="about">
+        <div class="section-heading">
+          <p class="section-kicker">A little introduction</p>
+          <h2>About <span>me</span></h2>
+        </div>
+        <div class="about-panel">
+          <div class="about-mark">R<span>.</span></div>
+          <div>
+            <h3>Building the web, one idea at a time.</h3>
+            <p>
+              I'm Rojeh Medhat, a front-end developer who loves creating
+              websites that look great and feel easy to use. I'm always
+              exploring new techniques, practicing my skills, and working on
+              projects that help me grow.
+            </p>
+          </div>
+          <div class="about-note">
+            <strong>01</strong><span>Curiosity<br />drives me</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-wrap" id="skills">
+        <div class="section-heading centered">
+          <p class="section-kicker">What I work with</p>
+          <h2>My <span>skills</span></h2>
+          <p class="section-subtitle">
+            The tools I use to bring web ideas to life.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <div class="skill-symbol">5</div>
+            <h3>HTML</h3>
+            <p>Semantic page structure</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <div class="skill-symbol">✳</div>
+            <h3>CSS</h3>
+            <p>Responsive layouts & styling</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <div class="skill-symbol">JS</div>
+            <h3>JavaScript</h3>
+            <p>Interactive web experiences</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <div class="skill-symbol">⚛</div>
+            <h3>React</h3>
+            <p>Component-based interfaces</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section section-wrap" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">Selected work</p>
+          <h2>Featured <span>projects</span></h2>
+        </div>
+        <div class="projects-grid">
+          <a class="project-link" href="./projects/Electronics Project/Index.html" target="_blank" rel="noopener">
+            <article class="project-card project-blue">
+              <div class="project-top">
+                <span>01 / WEB PROJECT</span><span>↗</span>
+              </div>
+              <div class="project-image">
+                <img
+                  src="./img/electronics-project.png"
+                  alt="Electronic devices and technology"
+                />
+              </div>
+              <h3>Electronics Project</h3>
+              <p>A modern project focused on electronic devices and technology.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+            </article>
+          </a>
+
+          <a class="project-link" href="./projects/Royal Resturant/index.html" target="_blank" rel="noopener">
+            <article class="project-card project-violet">
+              <div class="project-top">
+                <span>02 / RESTAURANT WEBSITE</span><span>↗</span>
+              </div>
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+                  alt="Elegant restaurant interior"
+                />
+                <span class="image-title">Royal Restaurant</span>
+              </div>
+              <h3>Royal Restaurant</h3>
+              <p>A restaurant website with an elegant design and welcoming dining experience.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+            </article>
+          </a>
+
+          <a class="project-link" href="./projects/Food-Lover-main/index.html" target="_blank" rel="noopener">
+            <article class="project-card project-cyan">
+              <div class="project-top">
+                <span>03 / FOOD WEBSITE</span><span>↗</span>
+              </div>
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85"
+                  alt="Freshly prepared restaurant meal"
+                />
+                <span class="image-title food-title">Food Lover</span>
+              </div>
+              <h3>Food Lover</h3>
+              <p>A food and restaurant website showcasing delicious meals and menu choices.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </article>
+          </a>
+
+          <a class="project-link" href="./projects/eduzah_times/index.html" target="_blank" rel="noopener">
+            <article class="project-card project-blue">
+              <div class="project-top">
+                <span>04 / NEWS WEBSITE</span><span>↗</span>
+              </div>
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1000&q=85"
+                  alt="Newsroom and journalism"
+                />
+                <span class="image-title news-title">Eduzah Times</span>
+              </div>
+              <h3>Eduzah Times</h3>
+              <p>A news and media website for stories, updates and headlines.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+            </article>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <div class="contact-copy">
+          <p class="section-kicker">Have an idea?</p>
+          <h2>Let's create<br /><span>something great.</span></h2>
+          <p>Have a project or just want to say hello? Send me a message.</p>
+          <a class="contact-email" href="mailto:kaptinoja7@gmail.com"
+            >kaptinoja7@gmail.com<span>↗</span></a
+          >
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">✉</div>
+          <h3>Get in touch</h3>
+          <p>I'm always happy to connect and talk about creative ideas.</p>
+          <a class="button button-primary" href="mailto:kaptinoja7@gmail.com"
+            >Send an email <span>↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="#home">R<span>.</span></a>
+      <p>Designed & built by Rojeh Medhat</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+      <small>© 2026 Rojeh Medhat. All rights reserved.</small>
+    </footer>
+  </body>
+</html>
